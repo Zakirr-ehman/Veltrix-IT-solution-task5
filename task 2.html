@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Day 5 - JavaScript Basics</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 50px;
+      background: #f2f2f2;
+    }
+
+    input, button {
+      padding: 10px;
+      margin: 10px;
+    }
+
+    .box {
+      margin-top: 20px;
+      padding: 20px;
+      background: white;
+      display: inline-block;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>JavaScript Basics Demo</h2>
+
+<div class="box">
+  <input type="text" id="name" placeholder="Enter your name">
+  <button onclick="showMessage()">Submit</button>
+
+  <p id="output">..............</p>
+</div>
+
+<script>
+  // Variable
+  let message = "zakir rehman";
+
+  // Function
+  function showMessage() {
+    // Get value (event action)
+    let name = document.getElementById("name").value;
+
+    if (name === "") {
+      message = "Please enter your name!";
+    } else {
+      message = "Hello friend " + name + " 👋";
+    }
+
+    // Show output
+    document.getElementById("output").innerText = message;
+  }
+</script>
+
+</body>
+</html>
